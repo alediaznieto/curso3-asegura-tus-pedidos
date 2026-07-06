@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+  <activities>
+    <activity id="http://7YiF6OCxalUV3uJUHWtyhAUY-GzeoKnN_rise" type="http://adlnet.gov/expapi/activities/course">
+      <name lang="en-US">Conoce la experiencia de compra y asegura tus pedidos y los de tu grupo</name>
+      <description lang="en-US"></description>
+      <launch lang="en-US">scormdriver/indexAPI.html</launch>
+    </activity>
+      <activity id="http://7YiF6OCxalUV3uJUHWtyhAUY-GzeoKnN_rise/G-Q_eM_-ZhsDHssLkB4MoAwaHj0H07nf" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Objetivo/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://7YiF6OCxalUV3uJUHWtyhAUY-GzeoKnN_rise/PPW8WhCVk_Ji0PCAlx9v22stTdDmgPWw" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Conoce cómo hacer pedidos para tu grupo en línea descendente y clientes/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://7YiF6OCxalUV3uJUHWtyhAUY-GzeoKnN_rise/T3ktTRzubFmkBr9tQR-EfiJYKYa4EACy" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Conoce cómo hacer pedidos combinados/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://7YiF6OCxalUV3uJUHWtyhAUY-GzeoKnN_rise/QUNpMvA5g7urs8phEGQTWCJORF-jkQFi" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Guía multimedia paso a paso/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://7YiF6OCxalUV3uJUHWtyhAUY-GzeoKnN_rise/JYfmENFNE9kWyMlKa-DmV-rgHO6KtwPB" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Explora y crea listas personalizadas/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://7YiF6OCxalUV3uJUHWtyhAUY-GzeoKnN_rise/7uZv4Klj5qGUZ8YqpkO48cV3e7t7q5EW" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Guía multimedia paso a paso/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://7YiF6OCxalUV3uJUHWtyhAUY-GzeoKnN_rise/45kMTB1OT3IaX_8RgwutEhd-cn27tOyG" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Encuesta/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+        </activities>
+</tincan>
